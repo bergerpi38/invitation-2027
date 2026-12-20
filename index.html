@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#fbf8f2">
+  <title>Site privé</title>
+  <link rel="icon" href="entree/colombe.webp">
+  <link rel="stylesheet" href="entree/fonts/fonts.css">
+  <link rel="stylesheet" href="entree.css">
+</head>
+<body>
+  <div class="guirlande" aria-hidden="true"></div>
+  <img class="colombe" src="entree/colombe.webp" alt="">
+  <div class="herbe" aria-hidden="true"></div>
+  <main class="boite">
+    <h1>Site privé</h1>
+    <p class="aide" id="aide">Entrez le mot de passe reçu avec votre invitation.</p>
+    <p class="attente" id="attente" hidden>Ouverture…</p>
+    <form id="formulaire" hidden>
+      <label for="mdp" class="sr">Mot de passe</label>
+      <div class="champ">
+        <input id="mdp" name="mdp" type="password" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="Mot de passe" required>
+        <button type="button" class="oeil" id="oeil" aria-label="Afficher le mot de passe" aria-pressed="false" aria-controls="mdp">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>
+            <path class="barre" d="M4 4l16 16"/>
+          </svg>
+        </button>
+      </div>
+      <button type="submit">Entrer</button>
+    </form>
+    <p class="erreur" id="erreur" role="alert"></p>
+  </main>
+  <noscript><p class="boite">Ce site a besoin de JavaScript pour s’ouvrir.</p></noscript>
+  <script src="acces-commun.js"></script>
+  <script src="entree.js"></script>
+</body>
+</html>

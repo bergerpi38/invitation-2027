@@ -1,0 +1,44 @@
+/* Page d'entrée : même décor que la première image de l'animation d'ouverture du site. */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body {
+  display: grid; place-items: center; padding: 250px 24px 96px; overflow: hidden;
+  background: #fbf8f2; color: #5e5e5e; font: 300 16px/1.6 "Josefin Sans", "Futura", system-ui, sans-serif;
+}
+.guirlande {
+  position: fixed; top: 120px; left: 0; width: 100%; height: 84px;
+  background: url(entree/guirlande-motif.webp) repeat-x 0 0 / auto 84px;
+}
+.colombe { position: fixed; left: 50%; top: 62px; width: 64px; margin-left: -32px; }
+.herbe {
+  position: fixed; left: 0; right: 0; bottom: 0; height: 60px;
+  background: url(entree/frise-herbes-fleurs.webp) repeat-x center bottom / auto 60px;
+}
+.boite { width: min(360px, 100%); text-align: center; }
+h1 { margin: 0 0 10px; color: #333; font-weight: 300; font-size: 26px; letter-spacing: .14em; text-transform: uppercase; }
+.aide, .attente { margin: 0 0 22px; }
+form { display: flex; flex-direction: column; gap: 12px; }
+input {
+  width: 100%; min-height: 48px; padding: 12px 14px; border: 1px solid #e4dccd; border-radius: 2px; background: #fff;
+  color: #333; font-family: inherit; font-weight: 300; font-size: 17px; text-align: center; letter-spacing: .04em;
+}
+input:focus { outline: 2px solid #c49a60; outline-offset: 2px; border-color: #c49a60; }
+button {
+  min-height: 48px; border: 1px solid #c49a60; border-radius: 2px; background: #c49a60; color: #fff;
+  font-family: inherit; font-weight: 400; font-size: 13px; letter-spacing: .18em; text-transform: uppercase; cursor: pointer;
+}
+button:hover { background: #a87f47; }
+button:disabled { opacity: .6; cursor: wait; }
+.champ { position: relative; }
+.champ input { padding-left: 48px; padding-right: 48px; }
+.oeil {
+  position: absolute; top: 0; right: 0; width: 48px; min-height: 48px; height: 100%; padding: 0;
+  display: flex; align-items: center; justify-content: center;
+  border: 0; background: transparent; color: #8a7a62; letter-spacing: 0;
+}
+.oeil:hover { background: transparent; color: #c49a60; }
+.oeil:focus-visible { outline: 2px solid #c49a60; outline-offset: -4px; }
+.oeil .barre { display: none; }
+.oeil[aria-pressed="true"] .barre { display: inline; }
+.erreur { min-height: 1.6em; margin: 14px 0 0; color: #a5482f; font-size: 15px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
